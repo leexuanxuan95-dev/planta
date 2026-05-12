@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planta · Plant Care + ID</title>
+  <meta name="description" content="Snap your plant. Get its name, watering schedule, sun needs. Never kill another houseplant. iOS only · 100% on-device." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🪴%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --forest: #1b5e20;
+      --leaf-dark: #2e7d32;
+      --leaf-light: #a5d6a7;
+      --cream: #f1f8e9;
+      --sage: #c8e6c9;
+      --ink: #15321a;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.55;
+    }
+    a { color: var(--forest); }
+    .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+    header {
+      background: linear-gradient(180deg, var(--cream) 0%, var(--sage) 100%);
+      padding: 80px 0 60px;
+      text-align: center;
+    }
+    .logo { font-size: 64px; line-height: 1; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 48px;
+      margin: 16px 0 8px;
+      color: var(--forest);
+    }
+    .tagline {
+      font-size: 18px;
+      color: #3b6b3f;
+      margin: 0 0 32px;
+    }
+    .cta {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--leaf-dark), var(--forest));
+      color: white;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 14px;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(27, 94, 32, 0.30);
+    }
+    .cta-secondary {
+      display: inline-block;
+      color: var(--forest);
+      text-decoration: none;
+      padding: 14px 20px;
+      margin-left: 8px;
+      font-weight: 500;
+    }
+
+    section { padding: 56px 0; }
+    h2 {
+      font-family: Georgia, serif;
+      font-size: 30px;
+      color: var(--forest);
+      margin: 0 0 24px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .feature {
+      background: white;
+      padding: 22px;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(27, 94, 32, 0.06);
+    }
+    .feature h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--forest);
+    }
+    .feature p { margin: 0; font-size: 14px; color: #2b4030; }
+
+    .pillars {
+      background: white;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 6px 22px rgba(27, 94, 32, 0.05);
+    }
+    .pillar-row {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(27, 94, 32, 0.08);
+    }
+    .pillar-row:last-child { border-bottom: 0; }
+    .pillar-row strong { color: var(--forest); }
+    .badge {
+      display: inline-block;
+      background: var(--sage);
+      color: var(--forest);
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-right: 8px;
+    }
+
+    footer {
+      padding: 40px 0 60px;
+      text-align: center;
+      color: #2b4030;
+      font-size: 13px;
+    }
+    footer a { margin: 0 10px; }
+    .small { font-size: 13px; color: #4c6b50; }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 36px; }
+      section { padding: 40px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">🪴</div>
+      <h1>Planta</h1>
+      <p class="tagline">Plant care + ID. 100% on-device. iOS only.</p>
+      <p class="small">Snap your plant. Get its name, watering schedule, sun needs. Never kill another houseplant.</p>
+      <div style="margin-top: 26px;">
+        <a class="cta" href="#features">See what it does</a>
+        <a class="cta-secondary" href="support.html">Get support</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="features">
+    <div class="container">
+      <h2>What's inside</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>📷 On-device plant ID</h3>
+          <p>Apple Vision + a personalised k-NN that learns your plants. Your photos never leave your phone.</p>
+        </div>
+        <div class="feature">
+          <h3>📅 Climate-aware calendar</h3>
+          <p>WeatherKit-tuned watering schedules. Less water in winter, more in summer — automatically.</p>
+        </div>
+        <div class="feature">
+          <h3>🩺 12-class leaf diagnosis</h3>
+          <p>Yellow tips, brown edges, spider mites — snap a leaf, get the cause + three fixes.</p>
+        </div>
+        <div class="feature">
+          <h3>🌱 Growth diary + timelapse</h3>
+          <p>A monthly photo of every plant. AVFoundation builds the timelapse on-device.</p>
+        </div>
+        <div class="feature">
+          <h3>⌚ Apple Watch + widgets</h3>
+          <p>Today's tasks on your wrist and on the lock screen. Tap to mark done.</p>
+        </div>
+        <div class="feature">
+          <h3>🔒 Genuinely private</h3>
+          <p>No accounts. No analytics. No tracking SDKs. No plant-retailer affiliates. CloudKit sync is opt-in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="pillars">
+        <h2 style="margin-top:0;">Why this exists</h2>
+        <div class="pillar-row">
+          <span class="badge">No data sale</span>
+          <span><strong>We don't sell anything but the app.</strong> No pot store. No fertiliser referrals. The watering advice isn't biased.</span>
+        </div>
+        <div class="pillar-row">
+          <span class="badge">No servers</span>
+          <span><strong>Identification + diagnosis run entirely on your iPhone.</strong> No upload path exists.</span>
+        </div>
+        <div class="pillar-row">
+          <span class="badge">Learns you</span>
+          <span><strong>The ID model gets smarter with every plant you confirm.</strong> Your personalised model lives only on your devices.</span>
+        </div>
+        <div class="pillar-row">
+          <span class="badge">Honest pricing</span>
+          <span><strong>Free download.</strong> Pro at $29.99/yr or $4.99/mo. Cancel any time in iOS Settings.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>
+        <a href="privacy.html">Privacy policy</a> ·
+        <a href="eula.html">Terms</a> ·
+        <a href="support.html">Support</a>
+      </p>
+      <p class="small">© 2026 Planta. iOS app — App Store coming soon.</p>
+    </div>
+  </footer>
+</body>
+</html>

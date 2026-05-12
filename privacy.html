@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · Planta</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro", system-ui, sans-serif;
+           color: #15321a; background: #f1f8e9; line-height: 1.6; margin: 0; }
+    .container { max-width: 760px; margin: 0 auto; padding: 60px 24px; }
+    h1 { font-family: Georgia, serif; color: #1b5e20; font-size: 36px; margin-bottom: 4px; }
+    h2 { color: #1b5e20; margin-top: 36px; }
+    a { color: #1b5e20; }
+    .small { color: #4c6b50; font-size: 14px; }
+    .pill {
+      display: inline-block; background: #c8e6c9; color: #1b5e20;
+      padding: 2px 10px; border-radius: 10px; font-size: 12px; font-weight: 600;
+      margin-right: 6px;
+    }
+    .back { display: inline-block; margin-bottom: 18px; text-decoration: none; }
+    .back::before { content: "← "; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="index.html">Planta home</a>
+    <h1>Privacy Policy</h1>
+    <p class="small">Effective: May 2026 · Last updated: May 2026</p>
+
+    <p>
+      Planta is a plant-care iOS app developed by <strong>Zhang Jiahao</strong>
+      ("we", "us"). This Privacy Policy describes what data Planta processes and what it does with it.
+      The short version: <strong>Planta has no servers, no analytics, no tracking SDKs, and never uploads your photos.</strong>
+    </p>
+
+    <h2>1. Data we collect</h2>
+    <p><span class="pill">None</span> by default. Planta does not require an account.</p>
+    <p>The app stores the following <em>only on your device</em> (and optionally in your private iCloud, via Apple's CloudKit, if you turn that on):</p>
+    <ul>
+      <li>Plant nicknames, species selections, rooms you create.</li>
+      <li>Photos you choose for identification or diagnosis (kept locally; you can delete any time).</li>
+      <li>Care history (when you watered, fertilised, etc.).</li>
+      <li>Personalised classifier examples — image feature prints with species labels you've confirmed.</li>
+    </ul>
+
+    <h2>2. Camera and photo library</h2>
+    <p>
+      When you take or pick a photo for identification or diagnosis, the image is processed entirely
+      on your iPhone using Apple's Vision and Core Image frameworks. <strong>No image leaves your device.</strong>
+    </p>
+
+    <h2>3. Location</h2>
+    <p>
+      With your permission, Planta requests <em>When In Use</em> location to query Apple's WeatherKit
+      service for your local climate (humidity / temperature). This adjusts watering frequency.
+      Your precise coordinates are not stored or transmitted to us — Apple's framework handles the WeatherKit query privately.
+    </p>
+
+    <h2>4. Calendar</h2>
+    <p>
+      If you enable "Export upcoming to Apple Calendar", Planta uses EventKit to write reminders to your default calendar.
+      We do not read your other calendar data.
+    </p>
+
+    <h2>5. Notifications</h2>
+    <p>Local Notifications only — scheduled on your device. We have no push server.</p>
+
+    <h2>6. CloudKit sync (Pro+ feature, opt-in)</h2>
+    <p>
+      If you opt in to CloudKit sync, your plant data is stored in your <em>private</em> iCloud database
+      and synced across your Apple devices. Apple operates this; we cannot read it.
+    </p>
+
+    <h2>7. Subscriptions and payment</h2>
+    <p>
+      Subscription purchases happen through Apple's StoreKit. Planta receives only an entitlement
+      ("Pro" or "Pro+") and trial state — never your payment details. Apple handles all billing.
+    </p>
+
+    <h2>8. Analytics / tracking</h2>
+    <p>
+      <span class="pill">Zero</span> Planta ships with no analytics SDKs, no crash reporters, no advertising IDs.
+      <code>NSUserTrackingUsageDescription</code> is intentionally not included because we don't track.
+    </p>
+
+    <h2>9. Children</h2>
+    <p>Planta is rated 4+ and does not knowingly collect data from children. No account, no data collection.</p>
+
+    <h2>10. Data retention &amp; deletion</h2>
+    <p>
+      Everything is on your device. Delete the app, or use Settings → "Erase all plants &amp; history",
+      and your data is gone. If you used CloudKit sync, deleting your iCloud data finishes the wipe.
+    </p>
+
+    <h2>11. Changes</h2>
+    <p>If this policy changes, the new version will appear here with a new effective date.</p>
+
+    <h2>12. Contact</h2>
+    <p>
+      Developer: <strong>Zhang Jiahao</strong><br />
+      Email: <a href="mailto:jasperabundant@gmail.com">jasperabundant@gmail.com</a><br />
+      Phone: +60 177023664
+    </p>
+
+    <p style="margin-top:40px;">
+      <a href="eula.html">Terms</a> · <a href="support.html">Support</a> · <a href="index.html">Home</a>
+    </p>
+  </div>
+</body>
+</html>
